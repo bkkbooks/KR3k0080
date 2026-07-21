@@ -17,7 +17,7 @@ metadata:
     short: CHANT
 assets:
   parts:
-  - {seq: 1, filename: KR3k0080_001-CHANT.yaml, hash: 'sha256:065dcc87a8664e9749295d82464426e6934fc641621d151e32b2f8a8ed46a1d5'}
+  - {seq: 1, filename: KR3k0080_001-CHANT.yaml, hash: 'sha256:a716ac2c6ce04678be18e0763bffe2befc217af197c84f398ecf2f4e7d6a9ae3'}
   - {seq: 2, filename: KR3k0080_002-CHANT.yaml, hash: 'sha256:32d9907ff9b34d5182899e9588af3bf7438247249b60039c845b77d1645da94f'}
   - {seq: 3, filename: KR3k0080_003-CHANT.yaml, hash: 'sha256:5897d99d36ffbb24bcc7678386ab2745134cefc72d0a185575e764b8be1ee0d1'}
   - {seq: 4, filename: KR3k0080_004-CHANT.yaml, hash: 'sha256:e49c3395502398bf46eca7cda9fe844c4f32de3bdd3d94b9282041adae50e0d2'}
@@ -35,7 +35,7 @@ assets:
   - {seq: 16, filename: KR3k0080_016-CHANT.yaml, hash: 'sha256:c0b6ecf9e863a52bae5a1836a913d3ef189afaf7d962b540c336673ac425f0f2'}
   - {seq: 17, filename: KR3k0080_017-CHANT.yaml, hash: 'sha256:c31196cea96657621a170f8d26a511183f24d8edbc8735e879c4e0ab5b8c3654'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3k0080_001-CHANT.markers.yaml, hash: 'sha256:8ce22a0db59aeca81f78f2de3345c78c90bc9f367e47a2ba28f4e7051594e17c'}
+  - {seq: 1, role: markers, filename: assets/KR3k0080_001-CHANT.markers.yaml, hash: 'sha256:140058bfeb4214a079d62c6691c66f86202e2478764ce90814b8d0a551459135'}
   - {seq: 2, role: markers, filename: assets/KR3k0080_002-CHANT.markers.yaml, hash: 'sha256:543f945df9a69b1cd7cd5a2a8e3c6f229b0e3d8c9d3c997660e41aca5a370b26'}
   - {seq: 3, role: markers, filename: assets/KR3k0080_003-CHANT.markers.yaml, hash: 'sha256:9cb07cedaca69c71f670aafd110bfa7182381be8772e267a9537ff04b8672001'}
   - {seq: 4, role: markers, filename: assets/KR3k0080_004-CHANT.markers.yaml, hash: 'sha256:7cf4c6bbefae932718a265e60cf4c0ebc823ba84b026181a52a54a656fa0f6a6'}
@@ -57,7 +57,7 @@ table_of_contents:
     seq: 1
     marker_id: KR3k0080_CHANT_001-1a.1-h
     span:
-    - front
+    - body
     - 0
     - 422
   label: 重刊增廣分門類林雜說序
@@ -223,4 +223,4 @@ table_of_contents:
   label: 類說跋
   type: section
   level: 1
-hash: sha256:ca1d382ea3dfddd516c0ba67356aacabd8c1c7cdc4395afa0a7fad32ebdc98ef
+hash: sha256:9e8f39475a4c6cf39d92638874872acae3dde0dc237febbb66c654a9810901c1
